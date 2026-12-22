@@ -1,7 +1,5 @@
 # westparker.com
 
-The personal website of West Parker. Built by hand in plain HTML, CSS and JavaScript, with no framework, template or build step.
-
 The homepage is an interactive star chart. Each named star is a project; hover over it or tap it to read about the project.
 
 ## Pages
